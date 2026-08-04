@@ -1,0 +1,10 @@
+# Apache: SPA sin pisar archivos estáticos (JS/CSS en /assets).
+# Si /assets/*.js existe, se sirve; si no, fallback a index.html.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>

@@ -1,0 +1,735 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700&family=Work+Sans:wght@500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: 204 100% 17%;
+    --color-primary-hex: #003558;
+    --color-accent: 17 68% 48%;
+    --color-accent-hex: #ce5d2a;
+    --color-text-secondary: 120 1% 41%;
+    --color-white: 0 0% 100%;
+    --color-gold: 37 77% 49%;
+    --color-light-gray: 200 3% 81%;
+    --color-dark: 204 100% 17%;
+
+    --background: 0 0% 100%;
+    --foreground: 204 100% 17%;
+    --card: 0 0% 100%;
+    --card-foreground: 204 100% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 204 100% 17%;
+    --primary: 204 100% 17%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 200 3% 81%;
+    --secondary-foreground: 204 100% 17%;
+    --muted: 210 20% 95%;
+    --muted-foreground: 120 1% 41%;
+    --accent: 17 68% 48%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 200 3% 81%;
+    --input: 200 3% 81%;
+    --ring: 204 100% 17%;
+    --radius: 0px;
+
+    /* Hero: mobile min-height = 100svh minus fixed header (see `HERO_MOBILE_HEADER_OFFSET_REM`) */
+    --hero-mobile-header-offset: 4.5rem;
+    --section-space-y: 4.5rem;
+    --surface-base: #ffffff;
+    --surface-soft: #ffffff;
+    --surface-primary-soft: #eef4f8;
+    --surface-primary-softer: #f6f9fc;
+
+    /**
+     * Hub (hero + tarjetas): usa solo tokens existentes del tema
+     * para evitar tonos no deseados.
+     */
+    --hub-pastel-stripe: hsl(var(--secondary));
+    --hub-pastel-stripe-text: hsl(var(--foreground));
+    --hub-pastel-panel: hsl(var(--muted));
+    --hub-pastel-cta: transparent;
+    --hub-pastel-cta-hover: hsl(var(--color-primary));
+    --hub-pastel-cta-text: hsl(var(--color-primary));
+    --hub-pastel-cta-text-hover: hsl(var(--primary-foreground));
+    --hub-pastel-cta-border: hsl(var(--color-primary));
+    --hub-pastel-accent-rule: hsl(var(--color-accent));
+    --hub-pastel-accent-hero: hsl(var(--color-accent));
+    --hub-pastel-accent-hero-soft: hsl(var(--color-accent));
+    --hub-pastel-image-well: hsl(var(--background));
+    --hub-pastel-hero-btn: hsl(var(--muted));
+    --hub-pastel-hero-btn-hover: hsl(var(--secondary));
+    --hub-pastel-hero-btn-border-hover: hsl(var(--border));
+  }
+}
+
+@layer components {
+  .text-description {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 24px;
+    color: #5f6771;
+  }
+
+  @media (min-width: 768px) {
+    .text-description {
+      font-size: 16px;
+      line-height: 26px;
+    }
+  }
+
+  .text-subtitle {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 26px;
+    color: #003457;
+  }
+
+  @media (min-width: 768px) {
+    .text-subtitle {
+      font-size: 20px;
+      line-height: 28px;
+    }
+  }
+
+  .agenda-item-title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 22px;
+    color: #003457;
+  }
+
+  @media (min-width: 640px) {
+    .agenda-item-title {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+
+  .hero-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 13px;
+    line-height: 20px;
+    color: #ffffff;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 480px) {
+    .hero-subtitle {
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .hero-subtitle {
+      font-size: 18px;
+      line-height: 29px;
+    }
+  }
+
+  /**
+   * Título principal sobre foto de hero (hub + landing de webinar).
+   * Desktop: Poppins 400, 68px, altura de línea 63.92px (#FFFFFF, mayúsculas).
+   * Móvil: tamaño fluido + semibold hasta md (misma progresión que el hub).
+   */
+  .hero-primary-headline {
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: clamp(2.1rem, 9.2vw, 3rem);
+    line-height: 0.96;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-wrap: balance;
+  }
+
+  @media (min-width: 640px) {
+    .hero-primary-headline {
+      font-size: clamp(2.2rem, 5.4vw, 3.4rem);
+    }
+  }
+
+  @media (min-width: 768px) {
+    .hero-primary-headline {
+      font-weight: 400;
+      font-size: 68px;
+      line-height: 63.92px;
+    }
+  }
+
+  /**
+   * Hero de landing webinar: títulos largos en móvil — menos “muro” de mayúsculas
+   * y mejor ajuste al ancho (el hub sigue usando solo `.hero-primary-headline`).
+   */
+  @media (max-width: 639px) {
+    .hero-webinar-headline {
+      font-size: clamp(1.125rem, 4.2vw + 0.55rem, 1.5rem);
+      line-height: 1.12;
+      letter-spacing: 0.02em;
+    }
+  }
+
+  /* Section titles: azul marca + acento naranja (parte en .section-title-emphasis) */
+  .section-title {
+    font-family: 'ForFuture Sans', 'Work Sans', system-ui, sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(1.65rem, 2.4vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    color: #003457;
+    text-transform: uppercase;
+  }
+
+  .section-shell {
+    padding-top: var(--section-space-y);
+    padding-bottom: var(--section-space-y);
+  }
+
+  .section-panel {
+    border: 1px solid #dde3ea;
+    border-radius: 0;
+    background: linear-gradient(180deg, #ffffff 0%, var(--surface-soft) 100%);
+    box-shadow: 0 12px 34px -28px rgba(15, 23, 42, 0.3);
+  }
+
+  .primary-soft-panel {
+    border: none;
+    background: linear-gradient(180deg, var(--surface-primary-softer) 0%, var(--surface-primary-soft) 100%);
+    box-shadow: 0 12px 30px -26px rgba(0, 53, 88, 0.28);
+  }
+
+  .primary-soft-strip {
+    border: none;
+    background-color: #f0f5fa;
+  }
+
+  .forfuture-name {
+    font-family: 'ForFuture Sans', 'Work Sans', system-ui, sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.005em;
+  }
+
+  .section-title-emphasis {
+    color: hsl(var(--color-accent));
+  }
+
+  /* Header text style */
+  .header-nav-text {
+    font-family: 'Work Sans', system-ui, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .webinar-hub-card:focus-visible {
+    outline: 2px solid var(--hub-pastel-accent-rule);
+    outline-offset: 2px;
+  }
+
+  /* Datos debajo de la imagen: colapsados en puntero fino hasta hover/focus */
+  .webinar-hub-card__details {
+    overflow: hidden;
+    border-top: 1px solid hsl(var(--border));
+    transition:
+      max-height 0.3s ease,
+      opacity 0.22s ease,
+      border-color 0.2s ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .webinar-hub-card__details {
+      max-height: 0;
+      margin: 0;
+      padding: 0;
+      opacity: 0;
+      pointer-events: none;
+      border-top-color: transparent;
+      border-top-width: 0;
+    }
+
+    .webinar-hub-card:hover .webinar-hub-card__details,
+    .webinar-hub-card:focus-within .webinar-hub-card__details {
+      max-height: 22rem;
+      margin: 0;
+      opacity: 1;
+      pointer-events: auto;
+      border-top-color: hsl(var(--border));
+      border-top-width: 1px;
+    }
+  }
+
+  @media (hover: none) {
+    .webinar-hub-card__details {
+      max-height: none;
+      opacity: 1;
+    }
+  }
+
+  @media (hover: hover) and (pointer: coarse) {
+    .webinar-hub-card__details {
+      max-height: none;
+      opacity: 1;
+    }
+  }
+
+  .webinar-hub-card__accent-line {
+    height: 3px;
+    width: 100%;
+    flex-shrink: 0;
+    background-color: var(--hub-pastel-accent-rule);
+  }
+
+  .webinar-hub-card__sidebar {
+    background-color: var(--hub-pastel-stripe);
+    color: var(--hub-pastel-stripe-text);
+  }
+
+  .webinar-hub-card__body {
+    background-color: var(--hub-pastel-panel);
+  }
+
+  .webinar-hub-card__cta {
+    border-radius: 0;
+    border: 1px solid var(--hub-pastel-cta-border);
+    background-color: var(--hub-pastel-cta);
+    color: var(--hub-pastel-cta-text);
+    cursor: pointer;
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease;
+  }
+
+  .webinar-hub-card__cta:hover {
+    /* Restore filled hover for CTAs: blue background + contrasting text */
+    background-color: var(--hub-pastel-cta-hover);
+    border-color: var(--hub-pastel-cta-hover);
+    color: var(--hub-pastel-cta-text-hover);
+  }
+
+  .webinar-hub-card__cta:focus-visible {
+    background-color: transparent;
+    border-color: var(--hub-pastel-cta-border);
+    color: var(--hub-pastel-cta-text-hover);
+  }
+
+  /* Tarjeta sin página aún: visible pero no navegable ("Próximamente"). */
+  .webinar-hub-card--coming-soon {
+    cursor: default;
+  }
+
+  /* Coming-soon cards reuse the same CTA; keep visual weight consistent */
+  .webinar-hub-card--coming-soon .webinar-hub-card__cta {
+    opacity: 1;
+    color: var(--hub-pastel-cta-text);
+    background-color: var(--hub-pastel-cta);
+    border-color: var(--hub-pastel-cta-border);
+    cursor: pointer;
+    pointer-events: auto;
+  }
+
+  .webinar-hub-card--coming-soon:hover .webinar-hub-card__cta {
+    background-color: var(--hub-pastel-cta-hover);
+    border-color: var(--hub-pastel-cta-hover);
+    color: var(--hub-pastel-cta-text-hover);
+  }
+
+  .webinar-hub-card--coming-soon .webinar-hub-card__cta:hover {
+    /* Apply same filled hover to 'Próximamente' cards as requested */
+    background-color: var(--hub-pastel-cta-hover);
+    border-color: var(--hub-pastel-cta-hover);
+    color: var(--hub-pastel-cta-text-hover);
+  }
+
+  /* Filtros hub: opciones suaves usando tokens del tema */
+  #webinars select option {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+
+  #webinars select option:checked {
+    background-color: hsl(var(--muted));
+    color: hsl(var(--foreground));
+  }
+
+  .hub-next-webinar__inner {
+    width: 100%;
+    max-width: none;
+  }
+
+  .hub-next-webinar__kicker {
+    color: var(--hub-pastel-accent-hero);
+  }
+
+  .hub-next-webinar__schedule {
+    color: #ffffff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  }
+
+  .btn-hub-hero {
+    border: 1px solid var(--hub-pastel-cta-border);
+    border-radius: 0.3rem;
+    background-color: var(--hub-pastel-hero-btn);
+    color: hsl(var(--foreground));
+    box-shadow: none;
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease;
+  }
+
+  .btn-hub-hero:hover {
+    background-color: var(--hub-pastel-hero-btn-hover);
+    border-color: var(--hub-pastel-hero-btn-border-hover);
+  }
+
+  .btn-hub-hero:focus-visible {
+    outline: 2px solid var(--hub-pastel-accent-rule);
+    outline-offset: 2px;
+  }
+
+  .btn-primary {
+    border: 1px solid hsl(var(--color-primary));
+    background-color: hsl(var(--color-primary));
+    color: #ffffff;
+    border-radius: 0.3rem;
+    box-shadow: 0 4px 12px -8px rgba(0, 53, 88, 0.55);
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease,
+      box-shadow 0.18s ease,
+      transform 0.12s ease;
+  }
+
+  .btn-primary:hover {
+    border-color: #002844;
+    background-color: #002844;
+    box-shadow: 0 7px 16px -10px rgba(0, 40, 68, 0.55);
+  }
+
+  .btn-primary:active {
+    border-color: #00253d;
+    background-color: #00253d;
+    transform: translateY(1px);
+    box-shadow: 0 3px 10px -8px rgba(0, 53, 88, 0.7);
+  }
+
+  .btn-primary:focus-visible {
+    outline: 2px solid #7ea5c3;
+    outline-offset: 2px;
+  }
+
+  .btn-primary:disabled {
+    border-color: #6e8aa0;
+    background-color: #6e8aa0;
+    color: #e5edf3;
+    box-shadow: none;
+    transform: none;
+    cursor: not-allowed;
+  }
+
+  /** CTA cabecera sobre hero (fondo oscuro): sin relleno, borde blanco; hover relleno blanco + texto marca. */
+  .btn-header-outline {
+    border: 1px solid #ffffff;
+    background-color: transparent;
+    color: #ffffff;
+    border-radius: 0.3rem;
+    box-shadow: none;
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease,
+      color 0.18s ease,
+      box-shadow 0.18s ease;
+  }
+
+  .btn-header-outline:hover {
+    background-color: #ffffff;
+    color: hsl(var(--color-primary));
+    border-color: #ffffff;
+    box-shadow: 0 4px 14px -8px rgba(0, 0, 0, 0.35);
+  }
+
+  .btn-header-outline:active {
+    background-color: #f1f5f9;
+    color: #00253d;
+    border-color: #f1f5f9;
+  }
+
+  .btn-header-outline:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.9);
+    outline-offset: 2px;
+  }
+
+  /** Misma idea en cabecera blanca: borde marca, sin relleno; hover relleno marca + texto blanco. */
+  .btn-header-outline-on-light {
+    border: 1px solid hsl(var(--color-primary));
+    background-color: transparent;
+    color: hsl(var(--color-primary));
+    border-radius: 0.3rem;
+    box-shadow: none;
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease,
+      color 0.18s ease,
+      box-shadow 0.18s ease;
+  }
+
+  .btn-header-outline-on-light:hover {
+    background-color: hsl(var(--color-primary));
+    color: #ffffff;
+    border-color: hsl(var(--color-primary));
+    box-shadow: 0 4px 14px -8px rgba(0, 53, 88, 0.4);
+  }
+
+  .btn-header-outline-on-light:active {
+    background-color: #002844;
+    border-color: #002844;
+    color: #ffffff;
+  }
+
+  .btn-header-outline-on-light:focus-visible {
+    outline: 2px solid rgba(0, 53, 88, 0.45);
+    outline-offset: 2px;
+  }
+
+  /**
+   * CTA sobre fondo oscuro (landing webinar + hub “próximo webinar”).
+   * Estado base: blanco + texto marca. Hover: naranja Tecport (`--color-accent-hex`).
+   */
+  .hero-cta {
+    border: 1px solid #ffffff;
+    background-color: #ffffff;
+    color: hsl(var(--color-primary));
+    border-radius: 0.3rem;
+    box-shadow: 0 4px 14px -8px rgba(0, 0, 0, 0.35);
+    text-decoration: none;
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease,
+      color 0.18s ease,
+      box-shadow 0.18s ease,
+      transform 0.12s ease;
+  }
+
+  .hero-cta:hover {
+    border-color: var(--color-accent-hex);
+    background-color: var(--color-accent-hex);
+    color: #ffffff;
+    box-shadow: 0 6px 22px -10px rgba(206, 93, 42, 0.42);
+  }
+
+  .hero-cta:visited {
+    color: hsl(var(--color-primary));
+  }
+
+  .hero-cta:visited:hover {
+    color: #ffffff;
+  }
+
+  .hero-cta:active {
+    border-color: #a84820;
+    background-color: #a84820;
+    color: #ffffff;
+    transform: translateY(1px);
+    box-shadow: 0 3px 12px -8px rgba(0, 0, 0, 0.4);
+  }
+
+  .hero-cta:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.95);
+    outline-offset: 3px;
+  }
+
+  .hero-cta:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+    background-color: #ffffff;
+    color: hsl(var(--color-primary));
+    border-color: rgba(255, 255, 255, 0.75);
+  }
+
+  .btn-modal-submit {
+    border: 1px solid #003558;
+    border-radius: 0.35rem;
+    background-color: #003558;
+    color: #ffffff;
+    min-height: 2.6rem;
+    transition:
+      background-color 0.18s ease,
+      border-color 0.18s ease,
+      color 0.18s ease,
+      transform 0.12s ease;
+  }
+
+  .btn-modal-submit:hover {
+    border-color: #111111;
+    background-color: #111111;
+    color: #ffffff;
+  }
+
+  .btn-modal-submit:active {
+    border-color: #cfd8df;
+    background-color: #ffffff;
+    color: #0f172a;
+    transform: translateY(1px);
+  }
+
+  .btn-modal-submit:focus-visible {
+    outline: 2px solid #7ea5c3;
+    outline-offset: 2px;
+  }
+
+  .soft-surface {
+    background-color: #ffffff;
+  }
+
+  .reveal-on-scroll {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+    transition:
+      opacity 0.5s ease,
+      transform 0.55s ease;
+    will-change: opacity, transform;
+  }
+
+  .reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .skip-link {
+    position: fixed;
+    left: 0.75rem;
+    top: -100%;
+    z-index: 100;
+    border-radius: 0.3rem;
+    background: #003558;
+    color: #ffffff;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: top 0.2s ease;
+  }
+
+  .skip-link:focus {
+    top: 0.75rem;
+  }
+
+  /**
+   * Hero image overlay: capa azul marca (#003558 vía --color-primary) + ligero velo oscuro.
+   * Doble capa explícita para que el tinte azul se perciba bien en móvil y escritorio.
+   */
+  .hero-visual-overlay {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    /* rgba: PostCSS no siempre tolera hsl(var(--x) / a) dentro de linear-gradient */
+    background-color: rgba(0, 53, 88, 0.38);
+    background-image: linear-gradient(180deg, rgba(0, 53, 88, 0.15) 0%, rgba(0, 28, 46, 0.55) 100%);
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-brand-primary font-body antialiased;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+
+    .reveal-on-scroll {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+/* Modal de registro: react-phone-input-2 alineado con inputs y por encima del overlay (z-50) */
+.registration-phone-input.react-tel-input {
+  width: 100%;
+  font-family: inherit;
+}
+
+.registration-phone-input.react-tel-input .country-list {
+  z-index: 100;
+  max-height: min(280px, 70dvh);
+  overflow-y: auto;
+}
+
+.registration-phone-input.react-tel-input .flag-dropdown {
+  border: 1px solid rgb(148 163 184);
+  border-radius: 0.375rem 0 0 0.375rem;
+  background: rgb(255 255 255);
+}
+
+.registration-phone-input.react-tel-input .flag-dropdown.open .selected-flag {
+  background: rgb(248 250 252);
+}
+
+.registration-phone-input.react-tel-input .form-control.registration-phone-input__field {
+  height: 2.25rem;
+  width: 100%;
+  border: 1px solid rgb(148 163 184);
+  border-left: none;
+  border-radius: 0 0.375rem 0.375rem 0;
+  font-size: 14px;
+  /* No fijar padding-left: la librería usa ~48px para no tapar el texto con la bandera */
+  color: rgb(15 23 42);
+  background: rgb(255 255 255);
+}
+
+.registration-phone-input.react-tel-input .form-control.registration-phone-input__field:focus {
+  outline: none;
+  border-color: rgb(0 53 88);
+  box-shadow: 0 0 0 2px rgb(0 53 88 / 0.25);
+}
+
+.registration-phone-input.react-tel-input .flag-dropdown.open {
+  border-color: rgb(0 53 88);
+}
+
+.registration-phone-input.react-tel-input .flag-dropdown.open + input.form-control {
+  border-color: rgb(0 53 88);
+}

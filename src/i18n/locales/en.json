@@ -1,0 +1,242 @@
+{
+  "language": {
+    "select": "Select language"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "skipToWebinars": "Skip to available webinars"
+  },
+  "hub": {
+    "seo": {
+      "title": "Tecport Webinars | Live sessions",
+      "description": "Tecport webinar platform. Upcoming sessions: Spanish (June 2) and Portuguese (June 11, 2026) with Villari.",
+      "keywords": "Tecport webinars, structural monitoring, critical assets, port operations, live sessions"
+    },
+    "headerLabel": "Webinars",
+    "listHeading": "Webinars",
+    "backToHub": "Back to webinars",
+    "backShort": "Back",
+    "heroCta": "View webinar",
+    "badgeEs": "Spanish",
+    "badgePt": "Portuguese",
+    "cta": "View details and register",
+    "nextWebinar": {
+      "kicker": "Next webinar"
+    },
+    "heroTitle": {
+      "line1": "UPCOMING",
+      "line2": "WEBINARS"
+    },
+    "card": {
+      "dateLabel": "Start",
+      "online": "Online",
+      "cta": "View more",
+      "comingSoon": "Coming soon"
+    },
+    "filters": {
+      "dateLabel": "Date",
+      "allDates": "Date (all)",
+      "languageLabel": "Language",
+      "allLanguages": "Language (all)",
+      "presenterLabel": "Partner",
+      "allPresenters": "Partner (all)",
+      "searchLabel": "Search",
+      "searchPlaceholder": "Search by name",
+      "clear": "Show all",
+      "open": "Filters",
+      "close": "Close",
+      "empty": "No webinars match the selected filters."
+    }
+  },
+  "seo": {
+    "title": "Tecport & Villari Webinar | Continuous monitoring of critical assets",
+    "description": "Register for Tecport and Villari's technical webinar on 24/7 continuous monitoring of critical assets in port operations.",
+    "keywords": "technical webinar, structural monitoring, critical assets, port operations, Tecport, Villari, sensors, predictive maintenance"
+  },
+  "nav": {
+    "menu": "Navigation menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Home",
+    "about": "About",
+    "audience": "Audience",
+    "agenda": "Topics",
+    "speakers": "Speakers",
+    "partners": "Partners",
+    "contact": "Contact"
+  },
+  "countdown": {
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "abbr": {
+      "days": "D",
+      "hours": "H",
+      "minutes": "M",
+      "seconds": "S"
+    }
+  },
+  "hero": {
+    "title": {
+      "line1": "Upcoming Technical",
+      "line2": "Webinar"
+    },
+    "subtitle": "Continuous monitoring of critical assets in port operations",
+    "date": "June 11, 2026 · 9:00 AM (GMT-5)",
+    "cta": "Register",
+    "reserve": "Reserve my seat",
+    "eventDetails": {
+      "dateLabel": "Date:",
+      "timeLabel": "Time:",
+      "formatLabel": "Format:",
+      "formatOnline": "Online",
+      "timezoneNote": "(GMT-5)"
+    }
+  },
+  "about": {
+    "title": {
+      "partA": "About the",
+      "partB": "Webinar"
+    },
+    "description1": "This webinar covers 24/7 continuous monitoring of critical assets to detect early damage signals using wireless and scalable sensor technology.",
+    "description2": "Designed for port-sector professionals looking to extend the life of equipment and steel infrastructure by monitoring crack propagation caused by fatigue."
+  },
+  "audience": {
+    "title": {
+      "partA": "Designed",
+      "partB": "for"
+    },
+    "description": "Key professionals and decision-makers in port operations, as well as clients, partners, and strategic followers interested in improving sector knowledge and performance."
+  },
+  "agenda": {
+    "title": {
+      "partA": "Webinar",
+      "partB": "Agenda"
+    },
+    "description": "Discover Villari's structural monitoring technology and solutions in depth.",
+    "items": {
+      "company": {
+        "title": "Villari Company Presentation",
+        "description": "Learn about Villari's background and track record in structural monitoring. With over 1,900 installed sensors and independent DNV certification, Villari is positioned as a leader in continuous monitoring solutions for critical assets."
+      },
+      "detectionTech": {
+        "title": "Crack Detection Technology",
+        "description": "Discover how Villari's innovative technology works, based on passive magnetic flux leakage and the so-called Villari effect. This technology detects structural changes in metallic materials before they become critical failures."
+      },
+      "hardware": {
+        "title": "Sensors and System Hardware",
+        "description": "Explore the Villari Ferro One product: available sensor types, transmitter, LoRaWAN connectivity, 4G gateway, resistance to harsh environmental conditions, extended battery life, and easy on-site installation."
+      },
+      "earlyDetection": {
+        "title": "Early Detection Capability",
+        "description": "Learn how Villari sensors detect crack growth at early stages, even before cracks are visible with conventional inspection methods such as ultrasound or magnetic particles."
+      },
+      "dashboard": {
+        "title": "Control Dashboard and Automated Analytics",
+        "description": "Explore the online system to view sensors in real time, review historical results, download data for analysis, and receive automatic alerts by email or phone whenever anomalies are detected."
+      },
+      "sensorPositioning": {
+        "title": "Sensor Positioning",
+        "description": "Understand where and how sensors can be placed across different structures. Sensors can detect cracks even when they are not parallel to the sensor axis or when they are beneath the material surface."
+      },
+      "industrialApplications": {
+        "title": "Industrial Applications",
+        "description": "Use cases in critical industrial equipment such as SAG mills, Ball Mills, and Rod Mills. Learn why reducing unplanned shutdowns and optimizing preventive maintenance programs is essential."
+      },
+      "realUseCases": {
+        "title": "Real Customer Use Cases",
+        "description": "Documented preventive-monitoring examples where Villari detected critical cracks before traditional non-destructive testing, enabling planned interventions and avoiding catastrophic failures."
+      },
+      "commercialValue": {
+        "title": "Commercial Value Proposition",
+        "description": "Key benefits: fast installation without long shutdowns, fully wireless operation, long-life battery (years without maintenance), early detection, permanent connectivity, high accuracy, and flexible leasing model."
+      },
+      "contactNextSteps": {
+        "title": "Contact and Next Steps",
+        "description": "Contact information to schedule personalized meetings, request on-site demos, quotations, or additional information on implementing Villari technology in your operations."
+      }
+    }
+  },
+  "speakers": {
+    "title": {
+      "partA": "Our",
+      "partB": "Speakers"
+    },
+    "description": "Meet the experts leading this session and sharing practical experience in critical asset monitoring.",
+    "showLinkedinHint": "Tap to open {{name}}'s LinkedIn",
+    "list": [
+      {
+        "name": "Alejandro Sarria",
+        "role": "Commercial Director, Tecport Group",
+        "company": "Tecport",
+        "bio": "Port equipment specialist with more than 20 years of experience in the sector."
+      },
+      {
+        "name": "Diederik Huslage",
+        "role": "Business Development Manager",
+        "company": "Villari",
+        "bio": "Business development professional with more than 30 years of experience connecting commercial strategy with high-value technology solutions."
+      }
+    ]
+  },
+  "partners": {
+    "title": {
+      "partA": "Our",
+      "partB": "Partners"
+    }
+  },
+  "contact": {
+    "title": {
+      "partA": "Contact",
+      "partB": "Information"
+    },
+    "person": "Sebastián Portal",
+    "email": "marketing@tecportglobal.com",
+    "registerFree": "Register for free"
+  },
+  "footer": {
+    "brand": "Tecport webinars portal",
+    "contact": "Contact us",
+    "location": "Location",
+    "rights": "All rights reserved.",
+    "quickLinks": "Quick Links"
+  },
+  "form": {
+    "closeModal": "Close form",
+    "eyebrow": "Reserve your seat",
+    "title": "Register for the Webinar",
+    "description": "Complete the form to reserve your spot. You will receive the access link by email.",
+    "requiredLegendTitle": "Required fields:",
+    "requiredLegend": "complete the fields marked with * to continue.",
+    "fields": {
+      "nombre": "First name",
+      "apellido": "Last name",
+      "email": "Email",
+      "empresa": "Company",
+      "cargo": "Job title",
+      "pais": "Country",
+      "telefono": "Phone (optional)"
+    },
+    "placeholders": {
+      "nombre": "e.g. Ana",
+      "apellido": "e.g. Perez",
+      "email": "name@company.com",
+      "empresa": "e.g. Tecport",
+      "cargo": "e.g. Maintenance Manager",
+      "pais": "e.g. Chile",
+      "telefono": "e.g. +56 9 1234 5678"
+    },
+    "legal": "After registration, you will receive the webinar access link by email.",
+    "emailHint": "Enter your email address.",
+    "emailCorporate": "Please enter a valid email address.",
+    "phoneSearchPlaceholder": "Search country or code",
+    "phoneSearchNotFound": "No matches",
+    "submit": "Register me",
+    "submitting": "Sending...",
+    "registrationSentTitle": "Registration sent",
+    "registrationSentEmailHint": "You will receive the invitation and the webinar access link by email.",
+    "registrationSentCta": "Got it",
+    "error": "Registration could not be completed. Please try again."
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "language": {
+    "select": "Selecionar idioma"
+  },
+  "a11y": {
+    "skipToContent": "Pular para o conteúdo principal",
+    "skipToWebinars": "Ir para os webinars disponíveis"
+  },
+  "hub": {
+    "seo": {
+      "title": "Tecport Webinars | Sessões ao vivo",
+      "description": "Plataforma de webinars da Tecport. Próximas sessões: espanhol (2 de junho) e português (11 de junho de 2026) com a Villari.",
+      "keywords": "Tecport Webinars, webinars Tecport, monitoramento estrutural, ativos críticos, operações portuárias, sessões ao vivo"
+    },
+    "headerLabel": "Webinars",
+    "listHeading": "Webinars",
+    "backToHub": "Voltar para webinars",
+    "backShort": "Voltar",
+    "heroCta": "Assistir ao webinário",
+    "badgeEs": "Espanhol",
+    "badgePt": "Português",
+    "cta": "Ver detalhes e inscrever-me",
+    "nextWebinar": {
+      "kicker": "Próximo webinar"
+    },
+    "heroTitle": {
+      "line1": "PRÓXIMOS",
+      "line2": "WEBINARS"
+    },
+    "card": {
+      "dateLabel": "Início",
+      "online": "Online",
+      "cta": "Ver mais",
+      "comingSoon": "Em breve"
+    },
+    "filters": {
+      "dateLabel": "Data",
+      "allDates": "Data (todas)",
+      "languageLabel": "Idioma",
+      "allLanguages": "Idioma (todos)",
+      "presenterLabel": "Parceiro",
+      "allPresenters": "Parceiro (todos)",
+      "searchLabel": "Buscar",
+      "searchPlaceholder": "Buscar por nome",
+      "clear": "Mostrar tudo",
+      "open": "Filtros",
+      "close": "Fechar",
+      "empty": "Não há webinars que correspondam aos filtros."
+    }
+  },
+  "seo": {
+    "title": "Webinar Tecport & Villari | Monitoramento contínuo de ativos críticos",
+    "description": "Inscreva-se no webinar técnico da Tecport e Villari sobre monitoramento contínuo 24/7 de ativos críticos em operações portuárias.",
+    "keywords": "webinar técnico, monitoramento estrutural, ativos críticos, operações portuárias, Tecport, Villari, sensores, manutenção preditiva"
+  },
+  "nav": {
+    "menu": "Menu de navegação",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "home": "Início",
+    "about": "Sobre",
+    "audience": "Público",
+    "agenda": "Temas",
+    "speakers": "Palestrantes",
+    "partners": "Parceiros",
+    "contact": "Contato"
+  },
+  "countdown": {
+    "days": "Dias",
+    "hours": "Horas",
+    "minutes": "Minutos",
+    "seconds": "Segundos",
+    "abbr": {
+      "days": "D",
+      "hours": "H",
+      "minutes": "M",
+      "seconds": "S"
+    }
+  },
+  "hero": {
+    "title": {
+      "line1": "Próximo Webinar",
+      "line2": "Técnico"
+    },
+    "subtitle": "Monitoramento contínuo de ativos críticos em operações portuárias",
+    "date": "11 de Junho de 2026 · 9:00 AM (GMT-5)",
+    "cta": "Registrar",
+    "reserve": "Reservar minha vaga",
+    "eventDetails": {
+      "dateLabel": "Data:",
+      "timeLabel": "Hora:",
+      "formatLabel": "Modalidade:",
+      "formatOnline": "Online",
+      "timezoneNote": "(GMT-5)"
+    }
+  },
+  "about": {
+    "title": {
+      "partA": "Sobre o",
+      "partB": "Webinar"
+    },
+    "description1": "Este webinar aborda o monitoramento contínuo 24/7 de ativos críticos para detectar sinais precoces de dano por meio de tecnologia de sensores sem fio e escalável.",
+    "description2": "Voltado para profissionais do setor portuário que desejam ampliar a vida útil de equipamentos e infraestrutura de aço por meio do monitoramento da propagação de trincas por fadiga."
+  },
+  "audience": {
+    "title": {
+      "partA": "Direcionado",
+      "partB": "a"
+    },
+    "description": "Profissionais-chave e tomadores de decisão em operações portuárias, além de clientes, parceiros e públicos estratégicos interessados em elevar conhecimento e desempenho no setor."
+  },
+  "agenda": {
+    "title": {
+      "partA": "Conteúdo do",
+      "partB": "Webinar"
+    },
+    "description": "Conheça em profundidade a tecnologia e as soluções de monitoramento estrutural da Villari.",
+    "items": {
+      "company": {
+        "title": "Apresentação da Empresa Villari",
+        "description": "Conheça a origem e trajetória da Villari em monitoramento estrutural. Com mais de 1.900 sensores instalados e certificação externa da DNV, a Villari se posiciona como líder em soluções de monitoramento contínuo para ativos críticos."
+      },
+      "detectionTech": {
+        "title": "Tecnologia de Detecção de Trincas",
+        "description": "Descubra como funciona a tecnologia inovadora da Villari, baseada em fuga de fluxo magnético passivo e no chamado efeito Villari. Essa tecnologia permite detectar mudanças estruturais em materiais metálicos antes que se tornem falhas críticas."
+      },
+      "hardware": {
+        "title": "Sensores e Hardware do Sistema",
+        "description": "Conheça o produto Villari Ferro One: tipos de sensores disponíveis, transmissor, conectividade LoRaWAN, gateway 4G, resistência a condições ambientais adversas, longa duração de bateria e facilidade de instalação em campo."
+      },
+      "earlyDetection": {
+        "title": "Capacidade de Detecção Precoce",
+        "description": "Aprenda como os sensores Villari detectam o crescimento de trincas em fases iniciais, mesmo antes de serem visíveis por métodos convencionais de inspeção, como ultrassom ou partículas magnéticas."
+      },
+      "dashboard": {
+        "title": "Painel de Controle e Análise Automatizada",
+        "description": "Explore o sistema online para visualizar sensores em tempo real, revisar resultados históricos, baixar dados para análise e receber alertas automáticos por e-mail ou telefone quando anomalias forem detectadas."
+      },
+      "sensorPositioning": {
+        "title": "Posicionamento de Sensores",
+        "description": "Entenda onde e como os sensores podem ser instalados em diferentes estruturas. Eles podem detectar trincas mesmo quando não estão paralelas ao sensor ou quando estão abaixo da superfície do material."
+      },
+      "industrialApplications": {
+        "title": "Aplicações Industriais",
+        "description": "Casos de uso em equipamentos industriais críticos, como moinhos SAG, Ball Mills e Rod Mills. Descubra a importância de reduzir paradas não planejadas e otimizar programas de manutenção preventiva."
+      },
+      "realUseCases": {
+        "title": "Casos Reais com Clientes",
+        "description": "Exemplos documentados de monitoramento preventivo em que a Villari detectou trincas críticas antes dos ensaios não destrutivos tradicionais, permitindo intervenções planejadas e evitando falhas catastróficas."
+      },
+      "commercialValue": {
+        "title": "Proposta de Valor Comercial",
+        "description": "Principais benefícios: instalação rápida sem longas paradas, operação totalmente sem fio, bateria de longa duração (anos sem manutenção), detecção precoce, conexão permanente, alta precisão e modelo de locação flexível."
+      },
+      "contactNextSteps": {
+        "title": "Contato e Próximos Passos",
+        "description": "Informações de contato para agendar reuniões personalizadas, solicitar demonstrações em campo, cotações ou informações adicionais sobre como implementar a tecnologia Villari em suas operações."
+      }
+    }
+  },
+  "speakers": {
+    "title": {
+      "partA": "Nossos",
+      "partB": "Palestrantes"
+    },
+    "description": "Conheça os especialistas que conduzirão esta sessão e compartilharão experiência prática em monitoramento de ativos críticos.",
+    "showLinkedinHint": "Toque para ver o LinkedIn de {{name}}",
+    "list": [
+      {
+        "name": "Alejandro Sarria",
+        "role": "Diretor Comercial do Grupo Tecport",
+        "company": "Tecport",
+        "bio": "Especialista em equipamentos portuários com mais de 20 anos de experiência no setor."
+      },
+      {
+        "name": "Diederik Huslage",
+        "role": "Business Development Manager",
+        "company": "Villari",
+        "bio": "Profissional de desenvolvimento de negócios com mais de 30 anos de experiência, conectando estratégias comerciais com soluções tecnológicas de alto valor."
+      }
+    ]
+  },
+  "partners": {
+    "title": {
+      "partA": "Nossos",
+      "partB": "Parceiros"
+    }
+  },
+  "contact": {
+    "title": {
+      "partA": "Informações de",
+      "partB": "Contato"
+    },
+    "person": "Sebastián Portal",
+    "email": "marketing@tecportglobal.com",
+    "registerFree": "Inscreva-se grátis"
+  },
+  "footer": {
+    "brand": "Portal de webinars Tecport",
+    "contact": "Fale conosco",
+    "location": "Localização",
+    "rights": "Todos os direitos reservados.",
+    "quickLinks": "Links Rápidos"
+  },
+  "form": {
+    "closeModal": "Fechar formulário",
+    "eyebrow": "Reserve sua vaga",
+    "title": "Registrar no Webinar",
+    "description": "Preencha o formulário para reservar sua vaga. Você receberá o link de acesso por e-mail.",
+    "requiredLegendTitle": "Campos obrigatórios:",
+    "requiredLegend": "preencha os campos marcados com * para continuar.",
+    "fields": {
+      "nombre": "Nome",
+      "apellido": "Sobrenome",
+      "email": "E-mail",
+      "empresa": "Empresa",
+      "cargo": "Cargo",
+      "pais": "País",
+      "telefono": "Telefone (opcional)"
+    },
+    "placeholders": {
+      "nombre": "Ex. Ana",
+      "apellido": "Ex. Silva",
+      "email": "nome@empresa.com",
+      "empresa": "Ex. Tecport",
+      "cargo": "Ex. Gerente de Manutenção",
+      "pais": "Ex. Chile",
+      "telefono": "Ex. +56 9 1234 5678"
+    },
+    "legal": "Após o registro, você receberá o link de acesso ao webinar por e-mail.",
+    "emailHint": "Insira seu endereço de e-mail.",
+    "emailCorporate": "Por favor insira um endereço de e-mail válido.",
+    "phoneSearchPlaceholder": "Buscar país ou código",
+    "phoneSearchNotFound": "Nenhum resultado",
+    "submit": "Registrar",
+    "submitting": "Enviando...",
+    "registrationSentTitle": "Registro enviado",
+    "registrationSentEmailHint": "Você receberá o convite e o link de acesso ao webinar por e-mail.",
+    "registrationSentCta": "Entendi",
+    "error": "Não foi possível concluir o registro. Tente novamente."
+  }
+}
